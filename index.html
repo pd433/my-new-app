@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Programming Adventure Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-card">
+    <h1>🎮 Programming Adventure</h1>
+
+    <div class="score-box">
+        🏆 Score: <span id="score">0</span>
+    </div>
+
+    <h2 id="question">Question Appears Here</h2>
+
+    <div class="options">
+        <button class="option-btn" onclick="checkAnswer(this)"></button>
+        <button class="option-btn" onclick="checkAnswer(this)"></button>
+        <button class="option-btn" onclick="checkAnswer(this)"></button>
+        <button class="option-btn" onclick="checkAnswer(this)"></button>
+    </div>
+
+    <p id="result"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
